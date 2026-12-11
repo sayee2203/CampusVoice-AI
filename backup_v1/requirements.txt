@@ -1,0 +1,12 @@
+streamlit
+pandas
+nltk
+# spacy (optional, only works on Python 3.13 or older)
+scikit-learn
+vaderSentiment
+plotly
+langdetect
+joblib
+# optional, for the pretrained emotion model:
+# transformers
+# torch

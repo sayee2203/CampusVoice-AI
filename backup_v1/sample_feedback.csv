@@ -1,0 +1,25 @@
+feedback,topic,source
+"The faculty explains concepts very clearly, and the practical sessions are helpful.",Teaching,synthetic
+"The computer lab computers are too slow, and the internet keeps disconnecting.",Infrastructure,synthetic
+"The placement team organized an excellent workshop, but I am worried about the number of companies visiting.",Placements,synthetic
+"The canteen food is expensive, and the waiting time is frustrating.",Campus Services,synthetic
+"Professors are supportive and always available to clear doubts.",Teaching,synthetic
+"Wi-Fi in the library is terrible and the projector in class 204 is broken.",Infrastructure,synthetic
+"Very few companies came for campus recruitment this year, I am disappointed.",Placements,synthetic
+"The annual fest was amazing and the hackathon was well organized.",Events,synthetic
+"Teaching staff rush through the syllabus and notes are not shared on time.",Teaching,synthetic
+"The lab equipment is outdated and several systems do not start.",Infrastructure,synthetic
+"Placement cell conducted useful mock interviews and resume sessions.",Placements,synthetic
+"Parking is a mess and the college bus is always late.",Campus Services,synthetic
+"The technical workshop was great, I learned a lot and enjoyed it.",Events,synthetic
+"Canteen is clean and the staff are polite, but the food quality is poor.",Campus Services,synthetic
+"Internet connectivity is poor in the computer laboratory, very frustrating.",Infrastructure,synthetic
+"Faculty are helpful, but the exam schedule is stressful.",Teaching,synthetic
+"I hope the placement cell brings more core companies next year.",Placements,synthetic
+"Seminar on AI was excellent and the speakers were inspiring.",Events,synthetic
+"The fee payment office is slow and staff are rude.",Campus Services,synthetic
+"Classrooms are clean and the library has a good collection of books.",Infrastructure,synthetic
+"The teacher explains very well and gives good practical examples.",Teaching,synthetic
+"Hostel water supply is irregular and the washroom is not cleaned.",Campus Services,synthetic
+"Sports day and cultural events were enjoyable and well managed.",Events,synthetic
+"Slow computers in the lab waste half of our practical time.",Infrastructure,synthetic

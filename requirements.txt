@@ -1,0 +1,26 @@
+# ---- core (works offline, installs on Python 3.12-3.14) ----
+streamlit>=1.46
+pandas
+numpy
+nltk
+scikit-learn
+vaderSentiment
+plotly
+langdetect
+joblib
+openpyxl
+python-docx
+reportlab
+matplotlib
+requests
+beautifulsoup4
+
+# ---- optional extras (the app runs without them and explains what is missing) ----
+# pretrained sentiment / emotion models (large downloads; may not support the newest Python yet):
+#   pip install transformers torch
+# Hindi/Marathi -> English translation:
+#   pip install deep-translator
+# real Word2Vec (use Python 3.12; otherwise a labelled PPMI+SVD fallback is used):
+#   pip install gensim
+# word clouds / KeyBERT:
+#   pip install wordcloud keybert
